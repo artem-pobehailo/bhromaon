@@ -1,0 +1,153 @@
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  list-style: none;
+}
+
+ body {  
+  padding: 0;  
+  margin: 0;
+ background-color: #e0e0e0;
+}
+
+.button {
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+.button:hover {
+  background-color: #555;
+}
+.button:focus {
+  outline: 2px solid orange; 
+}
+
+.conteiner{
+    display: flex;
+    width: 100%;      
+    margin: 0 auto;
+   
+  
+}
+.hero{
+  min-height: 862px;
+  background-color: #333;
+  background-size: cover; 
+background-position: center;
+background-repeat: no-repeat; 
+
+  background-image: -webkit-image-set(
+    url('./img/Exam/HeaderBackground.jpg') 1x,
+    url('./img/2x/HeaderBackground.jpg') 2x
+  );
+
+
+}
+  .titel{
+    font-family: "Josefin Sans", sans-serif;
+font-weight: 700;
+font-size: 48px;
+
+
+line-height: 1.08333;
+text-transform: uppercase;
+color: #fff;
+align-items: center;
+text-align: center;
+padding-top: 295px;
+padding-bottom: 8px;
+
+  }
+.text{
+  font-family: "Josefin Sans", sans-serif;
+font-weight: 400;
+font-size: 22px;
+
+/* line-height: 28px; */ 
+line-height: 1.27273;
+letter-spacing: 0.31em;
+color: #fff;
+align-items: center;
+text-align: center;
+
+padding-bottom: 48px;
+}
+
+
+.sub-text{
+  font-family: "Josefin Sans", sans-serif;
+font-weight: 400;
+font-size: 14px;
+
+/* line-height: 20px; */ 
+line-height: 1.42857;
+letter-spacing: 0.2em;
+text-align: center;
+color: #fff;
+padding-top: 211px;
+display: flex;
+ margin: 0 auto;
+ flex-direction: column;
+ gap: 4px;
+
+
+}
+
+.hero-svg{
+ 
+  fill: #fff;
+}
+
+.input{
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 647px; 
+  height: auto;
+  margin: 0 auto; 
+  position: relative;
+}
+.search-form__input{
+  display: flex;
+  width: 100%;
+  background: #fff;
+    border: none;
+    outline: none;
+    padding: 20px 36px;
+   font-family: "Josefin Sans", sans-serif;
+font-weight: 400;
+font-size: 14px;
+
+/* line-height: 20px; */ 
+line-height: 1.42857;
+letter-spacing: 0.2em;
+color: #999;
+
+}
+.search-form__button{
+  position: absolute;
+  right: 5px;
+  top: 4px;
+width: 139px;
+height: 52px;
+  display: flex;
+  border: none;
+align-items: center;
+justify-content: center;
+gap: 12px;
+background: #5373fd;
+font-family: "Aleo", sans-serif;
+font-weight: 400;
+font-size: 14px;
+line-height: 1.42857;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+color: #fff;
+
+}
