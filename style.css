@@ -17,6 +17,11 @@
   margin: 0;
  background-color: #e0e0e0;
 }
+a {
+  text-decoration: none; 
+  color: inherit;        
+  display: inline-block; 
+}
 
 .button {
   transition: background-color 0.3s ease, transform 0.2s;
@@ -149,5 +154,100 @@ line-height: 1.42857;
 letter-spacing: 0.1em;
 text-transform: uppercase;
 color: #fff;
+transition: background-color 0.3s ease, transform 0.2s;
 
+}
+
+.search-form__button:hover,
+.search-form__button:focus,
+.search-form__button:active
+{
+  background: #0f2ba7;
+}
+.header{
+  background: #5373fd;
+  display: flex;
+  justify-content: space-between;
+  padding: 32px 300px;
+  align-items: center;
+}
+.link{
+  font-family: "Josefin Sans", sans-serif;
+font-weight: 700;
+font-size: 24px;
+
+/* line-height: 28px; */ 
+line-height: 1.16667;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+color: #fff;
+}
+.nav-list{
+  display: flex;
+  gap: 40px;
+  font-family: "Aleo", sans-serif;
+font-weight: 400;
+font-size: 14px;
+
+/* line-height: 20px; */ 
+line-height: 1.42857;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+color: #fff;
+ list-style: none;
+}
+.nav-list li:hover{
+color: #0f2ba7;
+}
+.link:hover{
+color: #0f2ba7;
+}
+
+.choose{
+  min-height: 704px;
+  background-color: #333;
+  background-size: cover; 
+background-position: center;
+background-repeat: no-repeat; 
+
+  background-image: -webkit-image-set(
+    url('./img/Exam/WhyBackground.jpg') 1x,
+    url('./img/2x/WhyBackground.jpg') 2x
+  );
+
+display: flex;
+gap: 136px;
+padding: 124px 300px; 
+
+
+
+}
+.titel-choose{
+  font-family: "Aleo", sans-serif;
+font-weight: 400;
+font-size: 36px;
+
+/* line-height: 40px; */ 
+line-height: 1.11111;
+text-transform: capitalize;
+color: #fff;
+padding-top: 66px;
+text-align: start;
+padding-bottom: 24px;
+}
+
+.text-choose{
+  font-family: "Josefin Sans", sans-serif;
+font-weight: 300;
+font-size: 16px;
+
+/* line-height: 28px; */ 
+line-height: 1.75;
+letter-spacing: 0.1em;
+color: #fff;
+padding-bottom: 32px;
+}
+.choose-img2{
+  padding-top: 16px;
+  padding-left: 74px;
 }
